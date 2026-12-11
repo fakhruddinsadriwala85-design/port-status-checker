@@ -22,8 +22,6 @@ A command-line tool that checks which TCP ports on a computer answer, tells open
 3. In a second terminal, scan them: `python portcheck.py 127.0.0.1 --ports 6100-6110 --banner --log scan-log.txt`.
 4. Run the checks: `python check.py`.
 
-## How I checked it
-
 ### How I checked it
 
 - Ran `python check.py` and passed all 16 checks.
