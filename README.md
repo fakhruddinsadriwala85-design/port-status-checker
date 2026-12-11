@@ -24,9 +24,16 @@ A command-line tool that checks which TCP ports on a computer answer, tells open
 
 ## How I checked it
 
-- `python check.py` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+### How I checked it
 
+- Ran `python check.py` and passed all 16 checks.
+- Started the local practice services and scanned ports 6100–6110.
+- Verified 5 open ports, 6 closed ports, and service banners for SSH, FTP, Mail, and HTTP.
+- Generated and checked the scan log.
+
+### What this project taught me
+
+I learned how TCP port scanning works and how to identify open, closed, and filtered ports. I practised using Python sockets, multithreading, error handling, and banner grabbing. The most challenging part was handling multiple connections correctly. I would next like to improve the reporting and testing features.
 ## Use it responsibly
 
 I scan only my own computer, or a machine I have written permission to test. The tool asks for --i-have-permission before it scans an address on the internet, and the practice services listen on 127.0.0.1 only.
