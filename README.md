@@ -29,13 +29,10 @@ A command-line tool that checks which TCP ports on a computer answer, tells open
 - Verified 5 open ports, 6 closed ports, and service banners for SSH, FTP, Mail, and HTTP.
 - Generated and checked the scan log.
 
-### What this project taught me
-
-I learned how TCP port scanning works and how to identify open, closed, and filtered ports. I practised using Python sockets, multithreading, error handling, and banner grabbing. The most challenging part was handling multiple connections correctly. I would next like to improve the reporting and testing features.
 ## Use it responsibly
 
 I scan only my own computer, or a machine I have written permission to test. The tool asks for --i-have-permission before it scans an address on the internet, and the practice services listen on 127.0.0.1 only.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how TCP port scanning works and how to identify open, closed, and filtered ports. I practised using Python sockets, multithreading, error handling, and banner grabbing. The most challenging part was handling multiple connections correctly. I would next like to improve the reporting and testing features.
