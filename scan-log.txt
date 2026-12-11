@@ -1,0 +1,14 @@
+Port Check log
+Started:  2026-12-11T19:21:53+05:30
+Target:   127.0.0.1 (this computer)
+Ports:    6100-6110 (11 ports)
+Settings: timeout 3 s, 200 at a time, banners on
+Result:   5 open, 6 closed, 0 filtered, 0 errors in 2.0 s
+
+PORT   STATE     SERVICE      TIME  BANNER
+6101   open      -           0.00s  SSH-2.0-PracticeSSH_1.0
+6102   open      -           0.00s  220 Practice FTP service ready
+6103   open      -           0.01s  220 mail.practice.test ESMTP Practice ready
+6104   open      -           1.01s  HTTP/1.0 200 OK (PracticeWeb/1.0)
+6105   open      -           2.01s
+Closed:   6100, 6106-6110
